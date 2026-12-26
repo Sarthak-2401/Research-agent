@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "jsx": "react-jsx",
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "strict": false,
+    "types": ["node", "vite/client"]
+  },
+  "include": [
+    "frontend/src",
+    "frontend/vite.config.tsx",
+    "backend/src",
+    "agents/src",
+    "scripts"
+  ]
+}

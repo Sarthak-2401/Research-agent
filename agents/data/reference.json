@@ -1,0 +1,572 @@
+{
+  "contacts": {
+    "simplismart": [
+      [
+        "Amritanshu Jain",
+        "Co-founder and CEO",
+        "jainamritanshu"
+      ],
+      [
+        "Devansh Ghatak",
+        "Co-founder and CTO",
+        "devanshghatak"
+      ]
+    ],
+    "neuralgarage": [
+      [
+        "Mandar Natekar",
+        "Co-founder and CEO",
+        "mandar-natekar-8754071"
+      ],
+      [
+        "Subhabrata Debnath",
+        "Co-founder and CTO",
+        "sdebnath1989"
+      ]
+    ],
+    "humynlabs": [
+      [
+        "Ishank Gupta",
+        "Co-founder",
+        "ishankgupta"
+      ]
+    ],
+    "farmart": [
+      [
+        "Alekh Sanghera",
+        "Co-founder",
+        "alekh-sanghera-58a36778"
+      ]
+    ],
+    "zfunds": [
+      [
+        "Manish Kothari",
+        "Co-founder",
+        "manish-kothari-1529b14"
+      ]
+    ],
+    "slice": [
+      [
+        "Rajan Bajaj",
+        "Founder and CEO",
+        "rajanbajaj"
+      ]
+    ],
+    "ripikai": [
+      [
+        "Pinak Dattaray",
+        "Founder and CEO",
+        "pinak-dattaray"
+      ]
+    ],
+    "tbx": [
+      [
+        "Vaibhav Tambe",
+        "Co-founder",
+        "vaibhav-tambe"
+      ]
+    ],
+    "metafin": [
+      [
+        "Sandeep Chopra",
+        "Co-founder",
+        "sandeep-chopra-307bb6"
+      ]
+    ],
+    "prozo": [
+      [
+        "Ashvini Jakhar",
+        "Founder",
+        "ashvinijakhar"
+      ]
+    ],
+    "kello": [
+      [
+        "Mona Gandhi",
+        "Co-founder",
+        "monapgandhi"
+      ],
+      [
+        "Subramanya Jingade",
+        "Co-founder",
+        "subramanya-jingade"
+      ]
+    ]
+  },
+  "known": {
+    "metafin": "Fintech platform for solar financing",
+    "zfunds": "Wealthtech and AI tools for mutual fund distributors",
+    "tbx": "Fintech infrastructure for transaction banking",
+    "slice": "Digital banking and financial software",
+    "ripikai": "Computer vision software for industrial operations",
+    "sugarfit": "Healthtech platform for diabetes care",
+    "prozo": "Supply chain and logistics platform",
+    "kello": "AI people search engine",
+    "wealthq": "AI wealthtech platform",
+    "savitar": "AI software for energy and utilities"
+  },
+  "rules": [
+    [
+      "AI & data",
+      "\\b(?:artificial intelligence|generative ai|\\bai\\b|machine learning|\\bml\\b|llm|language model|computer vision|data platform|data intelligence|robotics|search engine|foundation model)\\b"
+    ],
+    [
+      "Software",
+      "\\b(?:software|saas|cloud|cybersecurity|developer tools|devops|api platform|digital platform|technology platform|enterprise platform|automation platform|workflow software|software platform|online marketplace|mobile app)\\b"
+    ],
+    [
+      "Fintech",
+      "\\b(?:fintech|wealthtech|digital banking|banking software|payment platform|payments? infrastructure|lending platform|credit platform|financial software|financial technology|insurtech)\\b"
+    ],
+    [
+      "Healthtech",
+      "\\b(?:healthtech|health technology|healthcare platform|digital health|medical software|clinical software|healthcare ai|patient care platform)\\b"
+    ],
+    [
+      "Edtech",
+      "\\b(?:edtech|education technology|learning platform|education software)\\b"
+    ],
+    [
+      "Logistics technology",
+      "\\b(?:logistics platform|supply chain software|supply chain platform|logistics technology|fleet management platform)\\b"
+    ],
+    [
+      "Climate technology",
+      "\\b(?:climate technology|climate tech|energy software|energy platform|clean energy technology)\\b"
+    ],
+    [
+      "Deep technology",
+      "\\b(?:semiconductor|chip startup|space technology|space tech|aerospace|robotics|advanced materials|industrial ai|industrial software)\\b"
+    ]
+  ],
+  "physical": "\\b(?:food brand|ice cream|snack brand|restaurant chain|QSR|fashion brand|clothing brand|lifestyle brand|tea brand|consumer products|fitness studio|pet food|pet care brand|beauty brand|cosmetics|home decor|toy brand|offline retail|physical stores|manufacturer|manufacturing plant|food processing)\\b",
+  "headers": [
+    "Company Name",
+    "Main Theme",
+    "Hired Interns Recently?",
+    "Funding Raised",
+    "Funding Date",
+    "Founder Name(s)",
+    "Founder Handle 1",
+    "Founder Handle 2",
+    "CTO / Senior Technical Person",
+    "Technical Handle 1",
+    "Technical Handle 2",
+    "Outreach Priority",
+    "Applied or Not?"
+  ],
+  "seed": [
+    {
+      "id": "seed-0",
+      "name": "Zoomedo",
+      "sector": "Healthtech",
+      "theme": "Elective surgery discovery and booking.",
+      "amount": "$350K",
+      "round": "Pre-seed",
+      "date": "2026-12-22",
+      "people": [
+        {
+          "name": "Garvit Maharwal",
+          "group": "Founder",
+          "role": "",
+          "profiles": []
+        },
+        {
+          "name": "Nandita Munjal",
+          "group": "Founder",
+          "role": "",
+          "profiles": []
+        }
+      ],
+      "sources": [
+        {
+          "kind": "Funding",
+          "label": "entrackr.com",
+          "url": "https://entrackr.com/snippets/healthcare-startup-zoomedo-raises-pre-seed-round-led-by-utkarsh-classes-founders-12934429",
+          "note": ""
+        }
+      ],
+      "intern": "Not Verified",
+      "priority": "Low",
+      "applied": "No",
+      "rationale": "Available coverage does not establish technical internships or outreach activity.",
+      "notes": ""
+    },
+    {
+      "id": "seed-1",
+      "name": "humanizetech.ai",
+      "sector": "Enterprise AI",
+      "theme": "AI tools for enterprise software implementation and management.",
+      "amount": "₹25 crore",
+      "round": "First institutional round",
+      "date": "2026-12-16",
+      "people": [],
+      "sources": [
+        {
+          "kind": "Funding",
+          "label": "inc42.com",
+          "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%E2%82%B925-cr/",
+          "note": ""
+        }
+      ],
+      "intern": "Not Verified",
+      "priority": "Medium",
+      "applied": "No",
+      "rationale": "Funding supports product development and AI capabilities.",
+      "notes": ""
+    },
+    {
+      "id": "seed-2",
+      "name": "FreeFly",
+      "sector": "Consumer",
+      "theme": "Fitness studio network developing new formats and supporting technology.",
+      "amount": "$2.2M",
+      "round": "Pre-seed",
+      "date": "2026-12-14",
+      "people": [],
+      "sources": [
+        {
+          "kind": "Funding",
+          "label": "entrackr.com",
+          "url": "https://entrackr.com/snippets/freefly-raises-22-mn-in-pre-seed-round-led-by-otp-ventures-centre-court-capital-12907180",
+          "note": ""
+        }
+      ],
+      "intern": "Not Verified",
+      "priority": "Low",
+      "applied": "No",
+      "rationale": "Available coverage does not establish technical internships or outreach activity.",
+      "notes": ""
+    },
+    {
+      "id": "seed-3",
+      "name": "Nabhdrishti Aerospace",
+      "sector": "Deep tech",
+      "theme": "Develops small jet engines.",
+      "amount": "₹77 crore",
+      "round": "",
+      "date": "2026-12-14",
+      "people": [],
+      "sources": [
+        {
+          "kind": "Funding",
+          "label": "entrackr.com",
+          "url": "https://entrackr.com/news/nabhdrishti-aerospace-raises-rs-77-cr-from-35north-ronnie-screwvala-and-others-12905998",
+          "note": ""
+        }
+      ],
+      "intern": "Not Verified",
+      "priority": "Low",
+      "applied": "No",
+      "rationale": "Available coverage does not establish technical internships or outreach activity.",
+      "notes": ""
+    },
+    {
+      "id": "seed-4",
+      "name": "Oolka",
+      "sector": "Fintech",
+      "theme": "AI agent for personal finance and credit management.",
+      "amount": "$45M",
+      "round": "Series B",
+      "date": "2026-12-10",
+      "people": [
+        {
+          "name": "Utkrishta Kumar",
+          "group": "Founder",
+          "role": "",
+          "profiles": []
+        }
+      ],
+      "sources": [
+        {
+          "kind": "Funding",
+          "label": "entrackr.com",
+          "url": "https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364",
+          "note": ""
+        }
+      ],
+      "intern": "Not Verified",
+      "priority": "Medium",
+      "applied": "No",
+      "rationale": "Funding announcement names AI research and engineering hiring.",
+      "notes": ""
+    },
+    {
+      "id": "seed-5",
+      "name": "Curium",
+      "sector": "Enterprise AI",
+      "theme": "Helps brands improve visibility in AI-generated answers.",
+      "amount": "$9M",
+      "round": "Seed",
+      "date": "2026-12-09",
+      "people": [
+        {
+          "name": "Ameet Deshpande",
+          "group": "Founder",
+          "role": "",
+          "profiles": []
+        },
+        {
+          "name": "Vishvak Murahari",
+          "group": "Founder",
+          "role": "",
+          "profiles": []
+        },
+        {
+          "name": "Karthik Narasimhan",
+          "group": "Founder",
+          "role": "",
+          "profiles": []
+        }
+      ],
+      "sources": [
+        {
+          "kind": "Funding",
+          "label": "yourstory.com",
+          "url": "https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners",
+          "note": ""
+        }
+      ],
+      "intern": "Not Verified",
+      "priority": "Medium",
+      "applied": "No",
+      "rationale": "Has India operations and announced plans to expand its team.",
+      "notes": ""
+    },
+    {
+      "id": "seed-6",
+      "name": "FarMart",
+      "sector": "Agritech",
+      "theme": "Connects buyers and suppliers across the food supply chain.",
+      "amount": "$35M",
+      "round": "Series C",
+      "date": "2026-12-03",
+      "people": [],
+      "sources": [
+        {
+          "kind": "Funding",
+          "label": "entrackr.com",
+          "url": "https://entrackr.com/news/agrifood-services-platform-farmart-raises-35-mn-in-series-c-round-12860927",
+          "note": ""
+        }
+      ],
+      "intern": "Not Verified",
+      "priority": "Low",
+      "applied": "No",
+      "rationale": "Available coverage does not establish technical internships or outreach activity.",
+      "notes": ""
+    },
+    {
+      "id": "seed-7",
+      "name": "Soket AI",
+      "sector": "Enterprise AI",
+      "theme": "Builds foundation models for Indian languages.",
+      "amount": "$27M incl. compute support",
+      "round": "Seed",
+      "date": "2026-12-01",
+      "people": [],
+      "sources": [
+        {
+          "kind": "Funding",
+          "label": "inc42.com",
+          "url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/",
+          "note": ""
+        }
+      ],
+      "intern": "Not Verified",
+      "priority": "Low",
+      "applied": "No",
+      "rationale": "Available coverage does not establish technical internships or outreach activity.",
+      "notes": ""
+    },
+    {
+      "id": "seed-8",
+      "name": "NeuralGarage",
+      "sector": "Enterprise AI",
+      "theme": "Video AI tools for dubbing and performance editing.",
+      "amount": "$3M",
+      "round": "Series A",
+      "date": "2026-12-01",
+      "people": [
+        {
+          "name": "Mandar Natekar",
+          "group": "Founder",
+          "role": "",
+          "profiles": []
+        }
+      ],
+      "sources": [
+        {
+          "kind": "Funding",
+          "label": "inc42.com",
+          "url": "https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/",
+          "note": ""
+        }
+      ],
+      "intern": "Not Verified",
+      "priority": "Medium",
+      "applied": "No",
+      "rationale": "CEO cites planned investment in research and engineering.",
+      "notes": ""
+    },
+    {
+      "id": "seed-9",
+      "name": "Astrobase Space Technologies",
+      "sector": "Deep tech",
+      "theme": "Develops orbital launch systems from Bengaluru.",
+      "amount": "$75M",
+      "round": "Series A",
+      "date": "2026-11-30",
+      "people": [],
+      "sources": [
+        {
+          "kind": "Funding",
+          "label": "inc42.com",
+          "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/",
+          "note": ""
+        }
+      ],
+      "intern": "Not Verified",
+      "priority": "Low",
+      "applied": "No",
+      "rationale": "Available coverage does not establish technical internships or outreach activity.",
+      "notes": ""
+    },
+    {
+      "id": "seed-10",
+      "name": "Humyn Labs",
+      "sector": "Robotics",
+      "theme": "Collects and labels real-world training data for robotics.",
+      "amount": "$47M equity and debt",
+      "round": "Series A",
+      "date": "2026-11-18",
+      "people": [
+        {
+          "name": "Ishank Gupta",
+          "group": "Founder",
+          "role": "",
+          "profiles": []
+        },
+        {
+          "name": "Manish Agarwal",
+          "group": "Founder",
+          "role": "",
+          "profiles": []
+        }
+      ],
+      "sources": [
+        {
+          "kind": "Funding",
+          "label": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+          "note": ""
+        },
+        {
+          "kind": "Hiring",
+          "label": "Humyn Labs careers",
+          "url": "https://humynlabs.ai/careers?role=job_6cb07e4e8b",
+          "note": "Engineering vacancies listed."
+        }
+      ],
+      "intern": "Not Verified",
+      "priority": "Medium",
+      "applied": "No",
+      "rationale": "Official careers site lists engineering openings. Internship status remains unverified.",
+      "notes": ""
+    },
+    {
+      "id": "seed-11",
+      "name": "Bharat Semi",
+      "sector": "Deep tech",
+      "theme": "Develops AI-enabled image sensors.",
+      "amount": "$24M",
+      "round": "Seed",
+      "date": "2026-11-15",
+      "people": [],
+      "sources": [
+        {
+          "kind": "Funding",
+          "label": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
+          "note": ""
+        }
+      ],
+      "intern": "Not Verified",
+      "priority": "Low",
+      "applied": "No",
+      "rationale": "Available coverage does not establish technical internships or outreach activity.",
+      "notes": ""
+    },
+    {
+      "id": "seed-12",
+      "name": "Simplismart",
+      "sector": "AI infrastructure",
+      "theme": "Optimizes model deployment and GPU use for AI inference.",
+      "amount": "$14M",
+      "round": "Series B",
+      "date": "2026-10-27",
+      "people": [
+        {
+          "name": "Amritanshu Jain",
+          "group": "Founder",
+          "role": "Co-founder and CEO",
+          "profiles": []
+        },
+        {
+          "name": "Devansh Ghatak",
+          "group": "Founder",
+          "role": "",
+          "profiles": []
+        }
+      ],
+      "sources": [
+        {
+          "kind": "Funding",
+          "label": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/10/27/nvidia-backs-indian-startup-helping-companies-run-ai-models-with-fewer-gpus/",
+          "note": ""
+        },
+        {
+          "kind": "Internship recruitment",
+          "label": "Full Stack Development Intern",
+          "url": "https://myinternships.in/internships/simplismart-full-stack-development-intern-bengaluru-e00d43",
+          "note": "Recruitment listing. Check availability before applying."
+        },
+        {
+          "kind": "Hiring",
+          "label": "Simplismart on Wellfound",
+          "url": "https://wellfound.com/company/simplismart",
+          "note": "Technical vacancies listed."
+        }
+      ],
+      "intern": "Yes",
+      "priority": "High",
+      "applied": "No",
+      "rationale": "Software internship recruitment and technical vacancies are documented. Check current openings.",
+      "notes": ""
+    },
+    {
+      "id": "seed-13",
+      "name": "Scimplify",
+      "sector": "Deep tech",
+      "theme": "Applies AI to specialty chemical and material production.",
+      "amount": "$25M",
+      "round": "Strategic equity",
+      "date": "2026-10-14",
+      "people": [],
+      "sources": [
+        {
+          "kind": "Funding",
+          "label": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/10/14/scimplify-raises-25m-to-challenge-chinas-grip-on-critical-materials-with-ai/",
+          "note": ""
+        }
+      ],
+      "intern": "Not Verified",
+      "priority": "Low",
+      "applied": "No",
+      "rationale": "Available coverage does not establish technical internships or outreach activity.",
+      "notes": ""
+    }
+  ]
+}

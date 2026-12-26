@@ -1,0 +1,7 @@
+node_modules/
+local/
+*.tmp
+dist/
+frontend/dist/
+__pycache__/
+*.py[cod]

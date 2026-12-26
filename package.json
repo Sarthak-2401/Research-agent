@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.16",
+    "vite": "^8.4.6"
+  },
+  "name": "venture-signal",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "tsx scripts/dev.tsx",
+    "start": "tsx scripts/dev.tsx",
+    "build": "vite build frontend --config frontend/vite.config.tsx",
+    "format": "prettier --write frontend/**/*.{tsx,css,html} backend/src/**/*.tsx agents/src/**/*.tsx scripts/*.tsx package.json tsconfig.json README.md",
+    "format:check": "prettier --check frontend/**/*.{tsx,css,html} backend/src/**/*.tsx agents/src/**/*.tsx scripts/*.tsx package.json tsconfig.json README.md",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  }
+}
